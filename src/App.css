@@ -1,0 +1,32 @@
+.App {
+  height: 100%;
+  width: 100%;
+  background-color: whitesmoke;
+}
+
+.MainContainer{
+  height: 100%;
+  width: 100%;
+  justify-content: center;
+  background-color: whitesmoke;
+}
+  
+ 
+
+.inputStyle{
+  width: 90%;
+  height: 60%;
+  flex-direction: column; 
+  margin-left: auto;
+  
+  
+  .flexStyle{
+      width: 80%;
+      margin:6px;  
+      align-items: center;
+      
+  }
+}
+.flexbutton{
+  margin: 5px auto;   
+}
